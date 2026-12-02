@@ -25,7 +25,7 @@ if (!hashes.size) throw new Error('Static export did not contain the expected in
 
 const policy = [
   "default-src 'self'",
-  `script-src 'self' ${[...hashes].sort().join(' ')}`,
+  `script-src 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/ ${[...hashes].sort().join(' ')}`,
   "script-src-attr 'none'",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:",
